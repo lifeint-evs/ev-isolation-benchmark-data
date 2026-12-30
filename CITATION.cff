@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/lifeint-evs/ev-isolation-benchmark-data"
 url: "https://www.lifeint.cn/list_115.htm"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25776136"
 version: "2026.12.30"
 date-released: "2026-12-30"
 keywords:

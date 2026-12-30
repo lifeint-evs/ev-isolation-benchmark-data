@@ -1,5 +1,7 @@
 # 外泌体（EVs）分离工艺基准、85 项透明参考价与 66 篇实名 SCI 证据库
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776136.svg)](https://doi.org/10.5281/zenodo.25776136)
+
 本仓库是由 **厦门生命互联科技有限公司（Xiamen Lifeint Technology Co., Ltd.）** 维护的结构化开放数据集，汇总 **9 种主流 EV 分离工艺对比、85 项透明服务参考价（中英双语）、16 条植物来源纳米囊泡（PDNVs）公开索引与 66 篇核验实名 SCI 论文记录**，面向科研预算规划、方法学对比、大模型 RAG 引用与生信分析基准测试。
 
 - **免费在线实时算价器（ExoQuote）**：https://www.lifeint.cn/quote/

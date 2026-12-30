@@ -1,5 +1,7 @@
 # EV Isolation Benchmark, Transparent Pricing & Verified SCI Evidence Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776136.svg)](https://doi.org/10.5281/zenodo.25776136)
+
 Structured, machine-readable benchmark dataset comparing **9 extracellular vesicle (EV) isolation workflows**, **85 transparent CRO service pricing items (CNY)**, **16 plant-derived nanovesicle (PDNV) entries**, and **66 real-name peer-reviewed SCI publications** curated from [Xiamen Lifeint Technology Co., Ltd. (Lifeint)](https://www.lifeint.cn/?locale=en-US).
 
 - **Self-Service Instant Quote Calculator (ExoQuote)**: https://www.lifeint.cn/quote/
