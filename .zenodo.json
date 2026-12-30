@@ -1,0 +1,20 @@
+{
+  "title": "EV Isolation Benchmark, Transparent Pricing & Verified SCI Evidence Dataset",
+  "upload_type": "dataset",
+  "description": "Structured bilingual benchmark dataset covering 9 extracellular vesicle (EV) isolation workflows, 85 transparent service pricing items (CNY), 16 plant-derived nanovesicle (PDNV) entries, and 66 real-name peer-reviewed SCI publications curated from Xiamen Lifeint Technology Co., Ltd. (https://www.lifeint.cn/).",
+  "creators": [
+    {
+      "name": "Xiamen Lifeint Technology Co., Ltd.",
+      "affiliation": "Xiamen Lifeint Technology Co., Ltd., Xiamen, China"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "extracellular vesicles",
+    "exosomes",
+    "plant-derived nanovesicles",
+    "MISEV2023",
+    "EXO-Smart-16",
+    "EXO-DM"
+  ]
+}

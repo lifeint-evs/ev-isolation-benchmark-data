@@ -1,0 +1,86 @@
+seq,module,service_name,unit_price,turnaround,scope_notes,provider,pricing_url,quote_calculator_url
+1,鉴定表征,蛋白定量（BCA）,50 元/样,1个工作日,采用BCA法测定裂解后的外泌体总蛋白浓度,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+2,上清制备,细胞基础培养,200 元/株,/,收集上清前的细胞基础培养，按细胞株数量计费 每株收取一次；上清收集培养费用按所选方式和体积另计,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+3,上清制备,细胞培养（2D培养）,5 元/ml,10个工作日,标准贴壁或悬浮细胞培养（培养皿/瓶/工厂）进行上清收集；常规每批上清至少50mL 需特殊培养基需单独询价，单批次上清≥50ml,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+4,上清制备,细胞培养（3D微载体）,2000 元/L,20个工作日,采用3D微载体悬浮培养的方式进行上清收集 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+5,样本分离,超速离心（经典流程）,200 元/50ml,3个工作日,采用经典差速超速离心技术（Differential UC）对样本进行外泌体分离 特殊样品如需稀释、酶解或非常规处理需单独询价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+6,样本分离,磁珠捕获（膜感应肽）,200 元/样,3个工作日,采用MSP膜感应肽偶联磁珠捕获的方法对样本进行总外泌体分离 样本体积≤1.5ml,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+7,样本分离,大体积样本分离（EXO-DM）,1500 元/L,10个工作日,结合多级膜过滤澄清、切向流浓缩、尺寸排阻或超速离心纯化系统进行大体积样品分离 样本体积≥3L,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+8,功能验证,功能检测（细胞增殖）,500 元/批,7个工作日,采用CCK8或EdU方法进行细胞增殖检测，一批最多检测60个孔 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+9,功能验证,功能检测（细胞周期）,250 元/样,7个工作日,采用PI单染流式检测方法进行细胞周期检测 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+10,功能验证,功能检测（细胞凋亡）,250 元/样,7个工作日,采用AnnexinV/PI双染流式或TUNEL检测方法进行细胞凋亡检测 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+11,功能验证,功能检测（细胞侵袭）,250 元/样,7个工作日,采用Transwell（铺基质胶matrigel）的方法进行细胞侵袭检测 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+12,功能验证,功能检测（细胞划痕）,250 元/样,7个工作日,采用枪尖进行细胞划痕的方法检测细胞的迁移能力 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+13,功能验证,功能检测（细胞炎症）,250 元/样,7个工作日,药物造模导致细胞炎症后，检测外泌体等成分是否有促炎或抗炎作用 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+14,功能验证,功能检测（斑马鱼模型）,5000 元/10条,20个工作日,采用斑马鱼模型评价外泌体的美白、修复、抗炎、毒性等指标 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+15,功能验证,功能检测（小鼠模型）,1000 元/只,20个工作日,采用小鼠模型评价外泌体的美白、修复、抗炎、毒性等指标 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+16,鉴定表征,蛋白检测（Western Blot）,100 元/样/指标,3个工作日,采用蛋白免疫印迹（Western Blot）检测外泌体蛋白指标；常规提供细胞阳性对照品，可选用CD9、CD63、CD81、TSG101、Syntenin1、Calnexin抗体 免费提供细胞阳性对照品及6种抗体指标（CD9/CD63/CD81/TSG101/Syntenin1/Calnexin）,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+17,鉴定表征,蛋白检测（NanoFCM）,200 元/样/指标,3个工作日,采用纳米流式（NanoFCM）检测外泌体蛋白指标；常规提供阴性对照，可选用CD9、CD63、CD81抗体 免费提供阴性对照及3种流式抗体指标（CD9/CD63/CD81）,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+18,组学分析,RNA提取（含定量）,150 元/样,2个工作日,采用外泌体微量RNA提取试剂盒进行RNA提取，并使用荧光仪进行RNA定量,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+19,组学分析,DNA提取（含定量）,150 元/样,2个工作日,采用外泌体微量DNA提取试剂盒进行DNA提取，并使用荧光仪进行DNA定量,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+20,组学分析,核酸质控（CE）,50 元/样,2个工作日,采用毛细管电泳（Qsep100）进行外泌体核酸的片段分布质控,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+21,组学分析,转录组（miRNA）,1000 元/样,20个工作日,采用Qiaseq进行miRNA建库测序及标准分析，下机数据量10M reads（3G RAW），默认illumina平台,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+22,组学分析,转录组（LncRNA）,1000 元/样,20个工作日,采用低起始量RNA文库构建与测序，包含LncRNA和mRNA标准分析，下机数据量10G RAW，默认illumina平台 标准分析已同时包含 LncRNA 与 mRNA，无需另加 mRNA 项目,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+23,组学分析,转录组（mRNA）,850 元/样,20个工作日,采用Smartseq进行mRNA建库测序及mRNA标准分析，下机数据量10G RAW，默认illumina平台,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+24,组学分析,蛋白组（DIA）,1000 元/样,20个工作日,采用DIA技术进行蛋白质谱检测及标准分析，默认使用Thermo Astral仪器平台,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+25,组学分析,代谢组（LC-MS/MS）,300 元/样,20个工作日,采用非靶代谢LC-MS/MS方法进行代谢组检测，默认使用QE/HF-X仪器平台；当样本为植物来源时采用针对植物小分子代谢物（糖类、氨基酸、核苷酸、生物碱、黄酮类、酚类等）的非靶代谢检测,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+26,组学分析,脂质组（LC-MS）,600 元/样,20个工作日,采用脂质组学相对定量LC-MS/MS方法进行脂质组检测，默认使用QE/HF-X仪器平台,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+27,组学分析,微生物组（16S）,500 元/样,20个工作日,采用三代测序平台Nanopore进行16S全长检测 推荐外泌体50ug或者DNA20ng,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+28,组学分析,宏基因组（mNGS）,600 元/样,20个工作日,采用二代T7平台进行宏基因组测序分析，每样10G原始数据；推荐送样量为10ug外泌体,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+29,组学分析,基因组（WGS）,3000 元/样,20个工作日,使用微量DNA建库试剂盒进行全基因组建库测序并分析 推荐外泌体50ug或者DNA20ng,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+30,组学分析,膜蛋白组（PBA）,6000 元/样,30个工作日,采用单外泌体临近编码测序（PBA）进行膜表面蛋白检测，默认使用550种蛋白panel 推荐外泌体或蛋白送样量10ug,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+31,质控分析,纯度检测（裂解法）,500 元/样,3个工作日,检测破膜剂（Triton X-100）裂解前后的外泌体颗粒浓度变化并分析纯度值,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+32,质控分析,纯度检测（染料法）,500 元/样,3个工作日,采用膜染料（Evmembrane Green Stains）进行外泌体膜标记并分析纯度值 仅适用于动物源性外泌体,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+33,质控分析,电位检测（Zetaview）,300 元/样,3个工作日,采用纳米颗粒跟踪系统NTA（Zetaview）检测外泌体的Zeta电位,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+34,质控分析,渗透压检测（SMC 30D）,200 元/样,3个工作日,采用渗透压摩尔浓度测定仪（SMC 30D）进行外泌体渗透压检测,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+35,质控分析,微生物检测（培养）,200 元/样,3个工作日,在微生物培养基中添加外泌体后摇菌72小时，检测是否有细菌/真菌污染,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+36,质控分析,支原体检测（qPCR）,200 元/样,3个工作日,采用qPCR方法检测外泌体是否存在支原体DNA残留,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+37,质控分析,内毒素检测（鲎试剂）,200 元/样,3个工作日,采用鲎试剂内毒素检测试剂盒检测外泌体的内毒素含量,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+38,质控分析,重金属检测（原子吸收）,600 元/样,5个工作日,采用原子吸收光谱法（AAS）检测铅、镉、铬、汞、砷等重金属元素含量,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+39,差异验证,引物设计与合成,100 元/套,1–2周,特异性逆转录引物及qPCR引物的设计与合成，按基因所需引物套数计费 默认每个基因1套，不乘样本数；已有引物可取消，特殊引物另行核价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+40,差异验证,逆转录,30 元/样,1–2周,将RNA逆转录合成cDNA，供后续qPCR检测使用 同一样本检测多个基因默认只计一次逆转录；已有cDNA可取消，需多次逆转录可调整数量,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+41,差异验证,基因验证（qPCR）,30 元/样/基因,3个工作日,采用实时荧光定量PCR技术对核酸进行定量检测，默认使用Bio-Rad CFX96仪器平台；仅含检测，不含逆转录和引物合成 仅含qPCR检测；引物、RNA提取及逆转录按实际送检材料另列，已有cDNA不自动加入逆转录,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+42,差异验证,基因验证（ddPCR）,200 元/样/基因,7个工作日,采用数字PCR技术对核酸进行定量检测，默认使用Qiagen仪器平台 探针法、染料法，费用根据实际情况收取,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+43,差异验证,基因验证（荧光素酶报告基因）,5000 元/组靶向关系,20个工作日,采用荧光素酶报告基因LUC方法检测靶向调控关系 按靶向关系组数计，不乘样本数；具体构建、对照及复孔方案需确认,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+44,组学分析,靶基因功能分析,1000 元/目标物种,10个工作日,进行靶基因预测、功能注释与富集分析 人、大鼠、小鼠来源默认包含；其他来源可选择分析至人、大鼠或小鼠，按1000元/目标物种计费,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+45,差异验证,标准曲线制备,75 元/管,1周,按已知浓度标准品，常规设置6个浓度梯度，进行逆转录与 qPCR 检测并绘制标准曲线，用于绝对定量 默认 6 个浓度梯度；仅在需要绝对定量时选择,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+46,差异验证,蛋白验证（Western Blot）,800 元/膜,5个工作日,采用蛋白免疫印迹（Western Blot）的方法进行蛋白指标检测 不包含抗体费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+47,差异验证,蛋白验证（ELISA）,600 元/板,5个工作日,采用酶联免疫吸附（ELISA）的方法进行蛋白指标检测 不包含试剂盒费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+48,差异验证,蛋白验证（CLIA）,600 元/板,5个工作日,采用化学发光免疫分析（CLIA）的方法进行蛋白指标检测 不包含试剂盒费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+49,差异验证,蛋白验证（SPR）,250 元/样/蛋白,5个工作日,采用表面等离子体共振（SPR）的方法进行蛋白指标检测 不包含抗体费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+50,示踪改造,荧光标记（染料法）,200 元/样,3个工作日,采用PKH26（红）和PKH67（绿）等染料进行外泌体荧光标记,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+51,示踪改造,荧光标记（病毒法）,3000 元/样,20个工作日,采用慢病毒介导CD63-GFP等表达系统实现外泌体内源性荧光标记 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+52,示踪改造,示踪成像（细胞共聚焦拍摄）,500 元/样,7个工作日,荧光外泌体与细胞共孵育后，激光共聚焦显微镜观测受体细胞对外泌体的摄取 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+53,示踪改造,示踪成像（斑马鱼荧光观测）,5000 元/10条,20个工作日,荧光外泌体添加到斑马鱼幼苗培养液或注射后，体视荧光显微镜拍摄 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+54,示踪改造,示踪成像（小动物活体成像）,250 元/只,7个工作日,荧光外泌体注射到小鼠体内后，采用小动物活体成像系统拍摄 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+55,示踪改造,外源装载（聚焦超声）,1000 元/样,3个工作日,采用自适应聚焦超声法将小分子药物加载到外泌体内部 体积≤2ml,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+56,示踪改造,外源装载（普通超声）,500 元/样,3个工作日,采用探头式超声仪将小分子药物加载到外泌体内部,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+57,示踪改造,外源装载（试剂转染）,1000 元/样,3个工作日,采用阳离子物质促进与脂质膜的相互作用，将核酸药物加载到外泌体内部 包含转染试剂费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+58,示踪改造,外源装载（脂质锚定）,500 元/样,3个工作日,采用DSPE-PEG分子锚定到外泌体磷脂双分子层膜，将功能分子锚定至外泌体表面 不含多肽合成费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+59,示踪改造,外源装载（亲和锚定）,500 元/样,3个工作日,采用CD63特异性结合肽（如CP05）进行外泌体修饰，实现靶向性或功能性 不含多肽合成费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+60,示踪改造,外源装载（点击化学）,1500 元/样,10个工作日,采用点击化学修饰（如SPAAC）将靶向或功能分子偶联至外泌体表面 不含多肽合成费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+61,示踪改造,内源装载（基因干扰）,2000 元/样,25个工作日,转染质粒或转导病毒使亲代细胞降低目标核酸或蛋白的表达 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+62,示踪改造,内源装载（基因过表达）,4000 元/样,25个工作日,转染质粒或转导病毒使亲代细胞提高目标核酸或蛋白的表达 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+63,示踪改造,仿生囊泡（细胞囊泡化）,1000 元/样,5个工作日,颗粒挤出仪对细胞膜进行微米级滤膜挤压破碎，重组形成纳米囊泡 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+64,示踪改造,囊泡杂合（超声+挤出）,1000 元/样,5个工作日,聚焦超声低频破坏两种囊泡后通过纳米颗粒挤出仪融合挤出特定尺寸囊泡 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+65,示踪改造,载药检测（qPCR）,600 元/样,3个工作日,采用实时荧光定量PCR定量核酸的方法检测外泌体载药效率 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+66,示踪改造,载药检测（纳米流式）,200 元/样,3个工作日,采用纳米流式检测药物标记荧光的方法检测外泌体载药效率 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+67,示踪改造,载药检测（HPLC）,1000 元/样,10个工作日,采用高效液相色谱HPLC的方法检测外泌体载药效率 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+68,示踪改造,载药检测（LC-MS）,1500 元/样,10个工作日,采用液质谱联用LC-MS的方法检测外泌体载药效率 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+69,示踪改造,载药检测（衍生化法）,1500 元/样,5个工作日,加入过量衍生物基团或荧光基团赋予强紫外吸收或荧光发射性质后定量 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+70,示踪改造,冷冻干燥（小型冻干）,500 元/批,5个工作日,小型冻干机冻干，单次最大处理样品量约200ml，2ml分装最高100瓶 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+71,示踪改造,冷冻干燥（大型冻干）,10000 元/批,15个工作日,大型冻干机冻干，单次处理样品量约40L，2ml分装最高20000瓶 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+72,示踪改造,凝胶制备（SA）,2000 元/批,15个工作日,海藻酸钠与交联剂交联形成水凝胶并将外泌体包裹其中 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+73,示踪改造,微针制备（贴片）,10000 元/批,15个工作日,外泌体冻干粉与玻尿酸等可溶性材料结合制备可溶性微针，实现皮下递送 涉及个性化实验需单独咨询报价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+74,样本分离,超速离心（蔗糖垫）,300 元/50ml,3个工作日,在超离基础上增加蔗糖垫层（Sucrose Cushion），进一步去除蛋白杂质，提升纯度,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+75,样本分离,超速离心（碘克沙醇密度梯度）,500 元/50ml,3个工作日,采用碘克沙醇（OptiPrep）密度梯度超速离心对样本进行外泌体分离 单批次≥6个样,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+76,样本分离,聚合物沉淀（PEG）,200 元/50ml,3个工作日,采用聚合物沉淀（PEG）的方法对样本进行外泌体分离,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+77,样本分离,超声纳滤（EXODUS）,600 元/500ul,5个工作日,采用超声纳滤芯片的方法对样本进行外泌体分离 样本体积≤1ml,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+78,样本分离,磁珠分选（免疫磁珠）,200 元/样,3个工作日,采用免疫磁珠抗体捕获表达特定膜蛋白的外泌体，经磁力架分选回收 不包含抗体和定制磁珠费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+79,样本分离,尺寸排阻（SEC）,200 元/样,3个工作日,采用尺寸排阻色谱（SEC）分离纯化外泌体 试剂盒采购费用根据样品体积和所选品牌另行核价,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+80,上清制备,组织酶解（动物）,200 元/样,3个工作日,采用胰酶、胶原酶等酶解方法将组织制备为上清液，用于后续外泌体分离；每3g计1份，不足3g按1份计 每 3g 为一个计价单位，不足 3g 按一份计,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+81,上清制备,植物组织酶解（小样测试）,200 元/批,3个工作日,按植物原料总重量进行植物组织酶解，获得用于后续外泌体分离的上清；每3g计1份，不足3g按1份计 酶解每3g为一个计价单位，不足3g按一份计；超离另按相同单位数收费；不含鉴定费用,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+82,鉴定表征,粒径检测（NanoFCM）,200 元/样,3个工作日,采用纳米流式（NanoFCM）检测外泌体的粒径和浓度 默认推荐,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+83,鉴定表征,粒径检测（Zetaview）,200 元/样,3个工作日,采用纳米颗粒跟踪系统NTA（Zetaview）检测外泌体的粒径和浓度,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+84,鉴定表征,粒径检测（NS300）,400 元/样,5个工作日,采用纳米颗粒跟踪系统NTA（NS300）检测外泌体的粒径和浓度,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
+85,鉴定表征,电镜检测（TEM）,200 元/样,3个工作日,外泌体负染后透射电镜形貌观察，默认提供6张图片（1000nm×1、500nm×1、200nm×1、100nm×3） 个性化参数调整,"厦门生命互联科技有限公司 (Xiamen Lifeint Technology Co., Ltd.)",https://www.lifeint.cn/list_115.htm,https://www.lifeint.cn/quote/
