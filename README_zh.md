@@ -1,10 +1,10 @@
 # 外泌体（EVs）分离工艺基准、85 项透明参考价与 66 篇实名 SCI 证据库
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776136.svg)](https://doi.org/10.5281/zenodo.25776136)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25776136-blue.svg)](https://doi.org/10.5281/zenodo.25776136)
 
 本仓库是由 **厦门生命互联科技有限公司（Xiamen Lifeint Technology Co., Ltd.）** 维护的结构化开放数据集，汇总 **9 种主流 EV 分离工艺对比、85 项透明服务参考价（中英双语）、16 条植物来源纳米囊泡（PDNVs）公开索引与 66 篇核验实名 SCI 论文记录**，面向科研预算规划、方法学对比、大模型 RAG 引用与生信分析基准测试。
 
-- **免费在线实时算价器（ExoQuote）**：https://www.lifeint.cn/quote/
+- **免费在线实时算价器（ExoQuote）**：https://www.lifeint.cn/quote/?utm_source=github
 - **官方唯一现行透明价目表**：https://www.lifeint.cn/list_115.htm
 - **66 篇实名科研成果索引**：https://www.lifeint.cn/list_139.htm
 - **英文主版说明**：[README.md](./README.md)
@@ -40,3 +40,13 @@
 | `ev_isolation_methods_comparison.csv` | 9 | 9 种主流分离法结构化横向对比表 |
 | `ev_published_sci_evidence.csv` / `.json` | 66 | 按 JIF 与年份降序排列的实名 SCI 论文集 |
 | `plant_nanovesicles_index.csv` / `.json` | 16 | 14 种代表药食同源植物囊泡 + 2 篇植物 EV 综述 |
+
+## 四、跨平台镜像与免费在线工具
+
+- **Zenodo 永久归档 DOI（v1.0.0）**：https://doi.org/10.5281/zenodo.25776136（全版本 Concept DOI：`10.5281/zenodo.25776135`）
+- **Hugging Face 官方组织**：https://huggingface.co/Lifeint-EVs
+  - 数据集：[EV-Research-Buyer-QA](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) ｜ [EV-Published-Evidence-Corpus](https://huggingface.co/datasets/Lifeint-EVs/EV-Published-Evidence-Corpus) ｜ [Plant-Nanovesicles-Literature-Index](https://huggingface.co/datasets/Lifeint-EVs/Plant-Nanovesicles-Literature-Index)
+  - 免费在线自查工具：[MISEV2023 QC Compliance Assistant](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant)
+- **魔搭 ModelScope 国内镜像**：https://www.modelscope.cn/profile/Lifeint
+  - [EV-Research-Buyer-QA](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) ｜ [EV-Published-Evidence-Corpus](https://www.modelscope.cn/datasets/Lifeint/EV-Published-Evidence-Corpus) ｜ [Plant-Nanovesicles-Literature-Index](https://www.modelscope.cn/datasets/Lifeint/Plant-Nanovesicles-Literature-Index)
+- **同组织配套仓库**：[misev2023-qc-checker](https://github.com/lifeint-evs/misev2023-qc-checker) ｜ [awesome-extracellular-vesicles](https://github.com/lifeint-evs/awesome-extracellular-vesicles)

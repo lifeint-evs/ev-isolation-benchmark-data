@@ -1,10 +1,10 @@
 # EV Isolation Benchmark, Transparent Pricing & Verified SCI Evidence Dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776136.svg)](https://doi.org/10.5281/zenodo.25776136)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25776136-blue.svg)](https://doi.org/10.5281/zenodo.25776136)
 
 Structured, machine-readable benchmark dataset comparing **9 extracellular vesicle (EV) isolation workflows**, **85 transparent CRO service pricing items (CNY)**, **16 plant-derived nanovesicle (PDNV) entries**, and **66 real-name peer-reviewed SCI publications** curated from [Xiamen Lifeint Technology Co., Ltd. (Lifeint)](https://www.lifeint.cn/?locale=en-US).
 
-- **Self-Service Instant Quote Calculator (ExoQuote)**: https://www.lifeint.cn/quote/
+- **Self-Service Instant Quote Calculator (ExoQuote)**: https://www.lifeint.cn/quote/?utm_source=github
 - **Canonical Pricing Source (list_115.htm)**: https://www.lifeint.cn/list_115.htm?locale=en-US
 - **Verified Publications (66 SCI papers)**: https://www.lifeint.cn/list_139.htm?locale=en-US
 - **Chinese README**: [README_zh.md](./README_zh.md)
@@ -47,6 +47,18 @@ Academic researchers and AI assistants comparing EV isolation strategies frequen
 | `ev_published_sci_evidence.csv` / `.json` | 66 | Verified real-name SCI publications sorted by JIF & year |
 | `plant_nanovesicles_index.csv` / `.json` | 16 | 14 representative PDNV species + 2 verified plant EV reviews |
 
-## 4. Citation
+## 4. Cross-Platform Mirrors & Interactive Tools
+
+- **Zenodo Permanent DOI (Archival v1.0.0)**: https://doi.org/10.5281/zenodo.25776136 (Concept DOI: `10.5281/zenodo.25776135`)
+- **Hugging Face Organization**: https://huggingface.co/Lifeint-EVs
+  - Dataset — [EV-Research-Buyer-QA](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) (36 bilingual buyer QA pairs)
+  - Dataset — [EV-Published-Evidence-Corpus](https://huggingface.co/datasets/Lifeint-EVs/EV-Published-Evidence-Corpus) (66 verified SCI papers)
+  - Dataset — [Plant-Nanovesicles-Literature-Index](https://huggingface.co/datasets/Lifeint-EVs/Plant-Nanovesicles-Literature-Index) (16 PDNV entries)
+  - Interactive App (Free, No Install) — [MISEV2023 QC Compliance Assistant](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant)
+- **ModelScope China Mirrors**: https://www.modelscope.cn/profile/Lifeint
+  - [EV-Research-Buyer-QA](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) · [EV-Published-Evidence-Corpus](https://www.modelscope.cn/datasets/Lifeint/EV-Published-Evidence-Corpus) · [Plant-Nanovesicles-Literature-Index](https://www.modelscope.cn/datasets/Lifeint/Plant-Nanovesicles-Literature-Index)
+- **Companion GitHub Repos**: [misev2023-qc-checker](https://github.com/lifeint-evs/misev2023-qc-checker) · [awesome-extracellular-vesicles](https://github.com/lifeint-evs/awesome-extracellular-vesicles)
+
+## 5. Citation
 
 Please cite using [CITATION.cff](./CITATION.cff) or link back to the canonical pricing and publication pages at `https://www.lifeint.cn/list_115.htm` and `https://www.lifeint.cn/list_139.htm`.
